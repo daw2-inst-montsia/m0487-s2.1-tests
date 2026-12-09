@@ -6,5 +6,5 @@ use PHPUnit\Framework\TestCase;
 
 class ProductStockTest extends TestCase
 {
-    // TODO alumnat: implementa els casos U01-U05 descrits al README.
+    // TODO alumnat: implementa els casos U01-U03 descrits al README.
 }
