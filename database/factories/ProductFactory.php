@@ -21,5 +21,13 @@ class ProductFactory extends Factory
         ];
     }
 
-    // TODO alumnat: afegeix els estats outOfStock i lowStock.
+    public function outOfStock(): static
+    {
+        return $this->state(fn () => ['stock' => 0]);
+    }
+
+    public function lowStock(): static
+    {
+        return $this->state(fn () => ['stock' => fake()->numberBetween(1, 5)]);
+    }
 }
