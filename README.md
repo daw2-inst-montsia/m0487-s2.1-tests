@@ -58,7 +58,7 @@ Completa `tests/Unit/ProductStockTest.php`. Prova directament els mètodes d'est
 
 ### 5. Faker i factories
 
-La factory `database/factories/ProductFactory.php` ja genera valors amb Faker. Revisa que siguen compatibles amb migració i validació. Afegeix els estats `outOfStock` (estoc 0) i `lowStock` (estoc d'1 a 5). Completa `DatabaseSeeder` perquè cree almenys 30 productes i mantinga SKU únics. Usa factories a les proves quan no necessites valors literals; quan el cas depenga d'un valor exacte, fixa'l explícitament amb `state()` o `create([...])`. No pressuposes que Faker generarà sempre el mateix valor.
+La factory `database/factories/ProductFactory.php` ja genera valors amb Faker. Revisa que siguen compatibles amb migració i validació. Afegeix els estats `outOfStock` (estoc 0) i `lowStock` (estoc d'1 a 5). Modifica `DatabaseSeeder` perquè cree almenys 30 productes i mantinga SKU únics. Usa factories a les proves quan no necessites valors literals; quan el cas depenga d'un valor exacte, fixa'l explícitament amb `state()` o `create([...])`. No pressuposes que Faker generarà sempre el mateix valor.
 
 ### 6. Execució i documentació
 
