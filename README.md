@@ -1,4 +1,4 @@
-# M0487 · Sprint 2.1 — Proves amb Laravel
+# M0487 · Laravel: casos de prova, tests unitaris i Faker
 
 ## Enunciat de la pràctica
 
