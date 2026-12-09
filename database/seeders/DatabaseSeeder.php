@@ -8,6 +8,7 @@ class DatabaseSeeder extends Seeder
 {
     public function run(): void
     {
-        // TODO alumnat: crea almenys 30 productes amb Product::factory().
+        // Product::factory()->count(10)->create();
+        // TODO alumnat: amplia les dades de demostració fins a almenys 30 productes.
     }
 }
