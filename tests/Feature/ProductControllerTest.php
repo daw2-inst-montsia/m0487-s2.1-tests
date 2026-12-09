@@ -9,5 +9,5 @@ class ProductControllerTest extends TestCase
 {
     use RefreshDatabase;
 
-    // TODO alumnat: implementa els casos F01-F14 descrits al README.
+    // TODO alumnat: implementa els casos F01-F04 descrits al README.
 }
